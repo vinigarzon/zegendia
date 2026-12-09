@@ -4,7 +4,7 @@ import type { Locale } from "@/lib/types";
 import { absoluteUrl } from "@/lib/utils";
 
 /** Pages that exist at the same path in both languages (Spanish at /x, English at /en/x). */
-const PAIRED_PATHS = new Set(["/", "/about", "/blog", "/case-studies", "/contact", "/products", "/products/oh-my-rewards", "/products/puntosplus"]);
+const PAIRED_PATHS = new Set(["/", "/about", "/blog", "/case-studies", "/contact", "/privacy", "/products", "/products/oh-my-rewards", "/products/puntosplus"]);
 
 /** hreflang alternates for a path, or undefined when the page has no twin in the other language. */
 export function languageAlternates(path: string) {

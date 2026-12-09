@@ -4,6 +4,8 @@
 import { Play } from "lucide-react";
 import { useState } from "react";
 
+import { gaEvent } from "@/lib/analytics";
+
 /** Change the folder when the video changes, so browsers and the CDN fetch the new files. */
 export const INTRO_VIDEO_BASE = "/videos/zegendia/v1";
 
@@ -25,7 +27,11 @@ export function IntroVideo({ locale, label }: { locale: "es" | "en"; label: stri
         <button
           aria-label={label}
           className="group absolute inset-0 block h-full w-full"
-          onClick={() => setSrc(`${base}-${window.matchMedia(PHONE).matches ? "v" : "h"}.mp4`)}
+          onClick={() => {
+            setSrc(`${base}-${window.matchMedia(PHONE).matches ? "v" : "h"}.mp4`);
+            // Google Analytics (only with permission): someone played the video.
+            gaEvent("video_start", { video_title: "Zegendia intro", video_provider: "zegendia.com" });
+          }}
           type="button"
         >
           <picture>
