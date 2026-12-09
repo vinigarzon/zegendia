@@ -29,7 +29,7 @@ export function IntroVideo({ locale, label }: { locale: "es" | "en"; label: stri
           className="group absolute inset-0 block h-full w-full"
           onClick={() => {
             setSrc(`${base}-${window.matchMedia(PHONE).matches ? "v" : "h"}.mp4`);
-            // Google Analytics (only with permission): someone played the video.
+            // Google Analytics: someone played the video.
             gaEvent("video_start", { video_title: "Zegendia intro", video_provider: "zegendia.com" });
           }}
           type="button"

@@ -2,8 +2,6 @@ import type { Route } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
-import { CookieSettingsLink } from "@/components/cookie-consent";
-
 import type { SiteContent } from "@/lib/types";
 import { isExternalHref } from "@/lib/utils";
 
@@ -193,13 +191,10 @@ export function SiteFooter({ content, locale }: SiteFooterProps) {
               <InstagramIcon />
               <span>@zegendia</span>
             </a>
-            <div className="flex gap-5">
-              {/* A plain link: a full load lets the language router do its work. */}
-              <a className="hover:text-white" href={locale === "en" ? "/en/privacy" : "/privacy"}>
-                {locale === "en" ? "Privacy" : "Privacidad"}
-              </a>
-              <CookieSettingsLink className="hover:text-white" locale={locale} />
-            </div>
+            {/* A plain link: a full load lets the language router do its work. */}
+            <a className="hover:text-white" href={locale === "en" ? "/en/privacy" : "/privacy"}>
+              {locale === "en" ? "Privacy" : "Privacidad"}
+            </a>
             <div>{content.legal}</div>
           </div>
         </div>

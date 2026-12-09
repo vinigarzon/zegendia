@@ -20,7 +20,7 @@ const MAIL = "[info@zegendia.com](mailto:info@zegendia.com)";
 export const PRIVACY: Record<Locale, PrivacyDoc> = {
   es: {
     title: "Política de privacidad",
-    description: "Qué datos recolecta zegendia.com, para qué, quién nos ayuda a procesarlos y cómo cambiar tu decisión sobre las cookies.",
+    description: "Qué datos recolecta zegendia.com, para qué, quién nos ayuda a procesarlos y cómo se miden las visitas.",
     updated: "Última actualización: 9 de diciembre de 2026",
     sections: [
       {
@@ -57,7 +57,7 @@ export const PRIVACY: Record<Locale, PrivacyDoc> = {
               "**Resend**: envío de correos (el aviso de tu consulta a nuestro equipo y la respuesta que recibes).",
               "**Cloudflare**: nombres de dominio, protección del sitio y Turnstile, la comprobación automática que distingue a una persona de un programa en los formularios. Para hacerlo, Cloudflare procesa datos técnicos de tu navegador y tu conexión según su [política de privacidad de Turnstile](https://www.cloudflare.com/turnstile-privacy-policy/).",
               "**OpenAI**: el asistente Zendi usa sus modelos para redactar respuestas; para eso le enviamos lo que escribes en el chat.",
-              "**Google**: Google Analytics, la medición de visitas descrita en la sección 5, solo si la aceptas."
+              "**Google**: Google Analytics, la medición de visitas descrita en la sección 5."
             ]
           },
           { p: "Cada uno tiene su propia política de privacidad." }
@@ -69,8 +69,8 @@ export const PRIVACY: Record<Locale, PrivacyDoc> = {
         blocks: [
           { p: "**Idioma.** El sitio está en español e inglés. Guardamos el idioma que eliges en una cookie propia, `zegendia_locale`, durante un año." },
           { p: "**Chat.** Para que Zendi recuerde la conversación mientras navegas, guardamos un identificador de sesión en el almacenamiento de tu navegador." },
-          { p: "**Google Analytics, solo si lo aceptas.** Te preguntamos si aceptas cookies de medición. Si aceptas, tu navegador carga Google Analytics, que guarda cookies propias de zegendia.com (`_ga` y parecidas, hasta dos años) y le envía a Google las páginas que ves, de dónde llegaste, el país y la ciudad aproximados de tu conexión, tu tipo de dispositivo y si enviaste el formulario de contacto o reprodujiste un video. Lo usamos para saber cuántas personas nos visitan y qué páginas sirven. No le mandamos a Google tu nombre, tu correo ni tu teléfono, y no lo usamos para publicidad. Google trata esos datos según su [política de privacidad](https://policies.google.com/privacy)." },
-          { p: "Si rechazas, no cargamos nada de Google y el sitio funciona igual. Guardamos tu decisión en una cookie propia, `zeg_consent`, durante 180 días. Puedes cambiarla cuando quieras desde «Cookies», al pie de cada página." }
+          { p: "**Google Analytics.** Para saber cuántas personas nos visitan y qué páginas sirven, zegendia.com carga Google Analytics en todas las visitas. Google Analytics guarda cookies propias de zegendia.com (`_ga` y parecidas, hasta dos años) y le envía a Google las páginas que ves, de dónde llegaste, el país y la ciudad aproximados de tu conexión, tu tipo de dispositivo y si enviaste el formulario de contacto o reprodujiste un video. No le mandamos a Google tu nombre, tu correo ni tu teléfono, y no lo usamos para publicidad. Google trata esos datos según su [política de privacidad](https://policies.google.com/privacy)." },
+          { p: "Si no quieres que te cuente, puedes bloquear las cookies en tu navegador o instalar el [complemento de inhabilitación de Google Analytics](https://tools.google.com/dlpage/gaoptout). El sitio funciona igual." }
         ]
       },
       {
@@ -84,7 +84,7 @@ export const PRIVACY: Record<Locale, PrivacyDoc> = {
   },
   en: {
     title: "Privacy policy",
-    description: "What zegendia.com collects, why, who helps us process it, and how to change your cookie choice.",
+    description: "What zegendia.com collects, why, who helps us process it, and how visits are measured.",
     updated: "Last updated: December 9, 2026",
     sections: [
       {
@@ -121,7 +121,7 @@ export const PRIVACY: Record<Locale, PrivacyDoc> = {
               "**Resend**: sending email (the notice of your inquiry to our team and the reply you receive).",
               "**Cloudflare**: domain names, site protection and Turnstile, the automatic check that tells a person from a program in forms. To do so, Cloudflare processes technical data from your browser and connection under its [Turnstile privacy policy](https://www.cloudflare.com/turnstile-privacy-policy/).",
               "**OpenAI**: the Zendi assistant uses its models to write replies; for that we send it what you write in the chat.",
-              "**Google**: Google Analytics, the visit measurement described in section 5, only if you accept it."
+              "**Google**: Google Analytics, the visit measurement described in section 5."
             ]
           },
           { p: "Each one has its own privacy policy." }
@@ -133,8 +133,8 @@ export const PRIVACY: Record<Locale, PrivacyDoc> = {
         blocks: [
           { p: "**Language.** The site is in Spanish and English. We keep the language you choose in our own cookie, `zegendia_locale`, for one year." },
           { p: "**Chat.** So that Zendi remembers the conversation while you browse, we keep a session identifier in your browser's storage." },
-          { p: "**Google Analytics, only if you accept it.** We ask whether you accept measurement cookies. If you accept, your browser loads Google Analytics, which stores first-party cookies on zegendia.com (`_ga` and similar, for up to two years) and sends Google the pages you view, where you came from, the approximate country and city of your connection, your device type, and whether you sent the contact form or played a video. We use it to know how many people visit us and which pages are useful. We do not send Google your name, email or phone, and we do not use it for advertising. Google handles that data under its [privacy policy](https://policies.google.com/privacy)." },
-          { p: "If you decline, we load nothing from Google and the site works the same. We store your choice in our own cookie, `zeg_consent`, for 180 days. You can change it anytime from «Cookies» at the bottom of every page." }
+          { p: "**Google Analytics.** To know how many people visit us and which pages are useful, zegendia.com loads Google Analytics on every visit. Google Analytics stores first-party cookies on zegendia.com (`_ga` and similar, for up to two years) and sends Google the pages you view, where you came from, the approximate country and city of your connection, your device type, and whether you sent the contact form or played a video. We do not send Google your name, email or phone, and we do not use it for advertising. Google handles that data under its [privacy policy](https://policies.google.com/privacy)." },
+          { p: "If you do not want to be counted, you can block cookies in your browser or install the [Google Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout). The site works the same." }
         ]
       },
       {
