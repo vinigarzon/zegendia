@@ -39,6 +39,7 @@ const LOCALIZED_STATIC_PATHS = new Set([
   "/blog",
   "/case-studies",
   "/contact",
+  "/privacy",
   "/products",
   "/products/oh-my-rewards",
   "/products/puntosplus"

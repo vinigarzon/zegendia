@@ -24,6 +24,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/case-studies",
     "/blog",
     "/contact",
+    "/privacy",
     "/en",
     "/en/about",
     "/en/products",
@@ -31,7 +32,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/en/products/puntosplus",
     "/en/case-studies",
     "/en/blog",
-    "/en/contact"
+    "/en/contact",
+    "/en/privacy"
   ];
 
   return [

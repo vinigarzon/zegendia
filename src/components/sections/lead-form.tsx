@@ -1,5 +1,6 @@
 "use client";
 
+import { gaEvent } from "@/lib/analytics";
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
@@ -203,6 +204,8 @@ export function LeadForm({ locale, formContent }: LeadFormProps) {
     }
 
     setStatus("success");
+    // Google Analytics (only with permission): contact form sent.
+    gaEvent("generate_lead", { lead_source: "contact_form" });
     setMessage(data.message ?? formContent.successMessage);
     setForm(initialState(locale));
   }
