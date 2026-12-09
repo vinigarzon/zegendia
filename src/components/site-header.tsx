@@ -4,7 +4,7 @@ import Image from "next/image";
 import type { Route } from "next";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { LinkButton } from "@/components/ui/button";
@@ -19,11 +19,47 @@ type SiteHeaderProps = {
 
 export function SiteHeader({ locale, nav, languageLabel }: SiteHeaderProps) {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const bar = useRef<HTMLDivElement>(null);
+
+  // The brand line at the top doubles as a reading-progress bar; the header tightens once you leave the top.
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+      if (bar.current) bar.current.style.transform = `scaleX(${progress.toFixed(4)})`;
+      setScrolled(window.scrollY > 24);
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (frame) cancelAnimationFrame(frame);
+    };
+  }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/6 bg-[#040816]/82 backdrop-blur-xl">
-      <div className="h-px bg-[linear-gradient(90deg,rgba(228,76,68,0.75),rgba(46,99,107,0.65),rgba(84,156,36,0.65),rgba(61,40,76,0.72))]" />
-      <div className="container-shell flex h-20 items-center justify-between gap-4">
+    <header
+      className={cn(
+        "sticky top-0 z-50 border-b backdrop-blur-xl transition-colors duration-300",
+        scrolled ? "border-white/10 bg-[#040816]/94" : "border-white/6 bg-[#040816]/70"
+      )}
+    >
+      <div className="h-[2px] bg-white/[0.06]">
+        <div
+          className="h-full origin-left bg-[linear-gradient(90deg,#e44c44,#2e636b,#549c24,#3d284c)]"
+          ref={bar}
+          style={{ transform: "scaleX(0)" }}
+        />
+      </div>
+      <div className={cn("container-shell flex items-center justify-between gap-4 transition-[height] duration-300", scrolled ? "h-16" : "h-20")}>
         <Link className="group flex items-center gap-3" href={(locale === "en" ? "/en" : "/") as Route}>
           <div className="relative h-11 w-[146px]">
             <Image

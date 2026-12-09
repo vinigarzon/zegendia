@@ -682,8 +682,8 @@ function getEarlyTopicAnswer(message: string, language: ChatLanguage) {
 
   if (hasTimingIntent(message)) {
     return language === "en"
-      ? "Implementation timing depends on customization, integrations, countries, and rules. With models like PuntosPlus, a base program can be configured very quickly; with a clear scope, an initial operating version can sometimes be available in very short timelines, even around 48 hours."
-      : "El tiempo de implementación depende de la personalización, integraciones, países y reglas. Con modelos como PuntosPlus, un programa base puede configurarse muy rápido; con un alcance claro, una versión operativa inicial puede estar disponible en tiempos muy cortos, incluso alrededor de 48 horas.";
+      ? "Implementation timing depends on customization, integrations, countries, and rules. With models like PuntosPlus, a base program is set up in about 30 minutes; custom programs take longer and depend on scope."
+      : "El tiempo de implementación depende de la personalización, integraciones, países y reglas. Con modelos como PuntosPlus, un programa base queda armado en unos 30 minutos; los programas a la medida toman más y dependen del alcance.";
   }
 
   if (hasPriceIntent(message)) {
@@ -706,8 +706,8 @@ function getEarlyTopicAnswer(message: string, language: ChatLanguage) {
 
   if (/\b(premios|recompensas|catalogo|catálogo|gift|fulfillment|redenciones|stock|rewards|prizes)\b/i.test(normalized)) {
     return language === "en"
-      ? "Zegendia can help with physical and digital rewards, gift cards, catalogs, redemptions, and fulfillment depending on the country and program model."
-      : "Zegendia puede ayudarte con premios físicos y digitales, gift cards, catálogos, redenciones y fulfillment según el país y el modelo del programa.";
+      ? "Zegendia can help with physical rewards delivered to the door in 17 Latin American countries, plus catalogs, redemptions and tracking, depending on the country and program model."
+      : "Zegendia puede ayudarte con premios físicos entregados a domicilio en 17 países de Latinoamérica, además de catálogos, canjes y seguimiento, según el país y el modelo del programa.";
   }
 
   return language === "en"
@@ -722,20 +722,20 @@ function getPriorityPublicAnswer(message: string, language: ChatLanguage, intent
 
   if (hasTimingIntent(message)) {
     return language === "en"
-      ? "Implementation timing depends on the level of customization. With models such as PuntosPlus, a company can configure a base program very quickly. For cases with a clear structure of points, rewards, portal, and rules, an initial operating version can be available in very short timelines, even around 48 hours if the scope is well defined. For a fully custom platform, integrations, countries, and rules should be reviewed before promising an exact timeline."
-      : "Depende del nivel de personalización. Con modelos como PuntosPlus, una empresa puede configurar un programa base en muy poco tiempo. Para casos con una estructura clara de puntos, premios, portal y reglas, se puede tener una versión operativa inicial en tiempos muy cortos, incluso alrededor de 48 horas si el alcance está bien definido. Para una plataforma totalmente a la medida, conviene revisar integraciones, países y reglas antes de prometer un plazo exacto.";
+      ? "Implementation timing depends on the level of customization. With models such as PuntosPlus, a company can configure a base program very quickly. With PuntosPlus, a base program is set up in about 30 minutes. For a fully custom platform, integrations, countries, and rules should be reviewed before promising an exact timeline."
+      : "Depende del nivel de personalización. Con modelos como PuntosPlus, una empresa puede configurar un programa base en muy poco tiempo. Con PuntosPlus, un programa base queda armado en unos 30 minutos. Para una plataforma totalmente a la medida, conviene revisar integraciones, países y reglas antes de prometer un plazo exacto.";
   }
 
   if (hasStockIntent(message) || intent === "stock") {
     return language === "en"
-      ? "No. With Oh My Rewards, you do not need to buy products in advance, fill warehouses, negotiate with providers, or manage deliveries. Zegendia can handle the catalog, providers, physical products, gift cards, top-ups, deliveries, and tracking across different LATAM countries."
-      : "No. Con Oh My Rewards no necesitas comprar productos por adelantado, llenar bodegas, negociar con proveedores ni manejar entregas. Zegendia puede encargarse del catálogo, proveedores, productos físicos, gift cards, recargas, entregas y tracking en diferentes países de LATAM.";
+      ? "No. With Oh My Rewards you do not buy products in advance, fill warehouses or manage deliveries country by country. We source each physical reward locally when someone redeems it and deliver it with a tracking number in 17 Latin American countries."
+      : "No. Con Oh My Rewards no compras productos por adelantado, no llenas bodegas ni manejas entregas país por país. Proveemos cada premio físico de forma local cuando alguien lo canjea y lo entregamos con número de guía en 17 países de Latinoamérica.";
   }
 
   if (hasPriceIntent(message) || intent === "precio") {
     return language === "en"
-      ? "Launching a loyalty program is not necessarily expensive. With PuntosPlus, a business can start from an accessible plan, beginning around US$49 per month, and grow over time according to its needs. For custom or regional solutions, pricing depends on scope, countries, integrations, operations, and expected volume, so the team should review the case before quoting."
-      : "No necesariamente es caro lanzar un programa de lealtad. Con PuntosPlus, una empresa puede comenzar desde un plan accesible, desde aproximadamente US$49 al mes, y crecer según sus necesidades. Para soluciones personalizadas o regionales, el precio depende del alcance, países, integraciones, operación y volumen esperado, por eso conviene revisar el caso antes de cotizar.";
+      ? "Launching a loyalty program is not necessarily expensive. With PuntosPlus you start free with up to 100 participants, and paid plans start at US$49 per month as the program grows. For custom or regional solutions, pricing depends on scope, countries, integrations, operations, and expected volume, so the team should review the case before quoting."
+      : "No necesariamente es caro lanzar un programa de lealtad. Con PuntosPlus empiezas gratis con hasta 100 participantes, y los planes pagados arrancan en US$49 al mes a medida que el programa crece. Para soluciones personalizadas o regionales, el precio depende del alcance, países, integraciones, operación y volumen esperado, por eso conviene revisar el caso antes de cotizar.";
   }
 
   if (intent === "contacto" || isContactAction(message)) {

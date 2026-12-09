@@ -60,8 +60,8 @@ export async function ProductsPage({ locale }: { locale: Locale }) {
     "Oh My Rewards": {
       details: locale === "en" ? "/en/products/oh-my-rewards" : "/products/oh-my-rewards",
       detailsLabel: locale === "en" ? "See details" : "Ver detalles",
-      platform: "https://app.ohmyrewards.com",
-      platformLabel: locale === "en" ? "Open platform" : "Abrir plataforma",
+      platform: locale === "en" ? "https://ohmyrewards.com" : "https://ohmyrewards.com/es",
+      platformLabel: locale === "en" ? "Go to ohmyrewards.com" : "Ir a ohmyrewards.com",
       logo: {
         src: "/images/brand/oh-2.svg",
         widthClass: "w-[150px]",
@@ -71,8 +71,8 @@ export async function ProductsPage({ locale }: { locale: Locale }) {
     PuntosPlus: {
       details: locale === "en" ? "/en/products/puntosplus" : "/products/puntosplus",
       detailsLabel: locale === "en" ? "See details" : "Ver detalles",
-      platform: "https://puntosplus.com",
-      platformLabel: locale === "en" ? "Open platform" : "Abrir plataforma",
+      platform: locale === "en" ? "https://puntosplus.com/en" : "https://puntosplus.com",
+      platformLabel: locale === "en" ? "Go to puntosplus.com" : "Ir a puntosplus.com",
       logo: {
         src: "/images/brand/puntosplus-logo-white.png",
         widthClass: "w-[230px]",
@@ -225,7 +225,7 @@ export async function ProductsPage({ locale }: { locale: Locale }) {
       <CTASection
         primary={{ href: locale === "en" ? "/en/contact" : "/contact", label: locale === "en" ? "Talk to the team" : "Hablar con el equipo" }}
         primaryVariant="brandWarm"
-        secondary={{ href: "https://puntosplus.com", label: "PuntosPlus" }}
+        secondary={{ href: locale === "en" ? "https://puntosplus.com/en" : "https://puntosplus.com", label: "PuntosPlus" }}
         secondaryVariant="brandGreen"
         text={
           locale === "en"

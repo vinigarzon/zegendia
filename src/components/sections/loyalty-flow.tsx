@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/motion/reveal";
 import { getSectionKickerAccentClass, type AccentTone } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 
@@ -6,10 +7,14 @@ type LoyaltyFlowProps = {
   title: string;
   steps: string[];
   accent?: AccentTone;
+  locale?: "es" | "en";
 };
 
-export function LoyaltyFlow({ eyebrow, title, steps, accent = "cyan" }: LoyaltyFlowProps) {
-  const labels = ["Behavior", "Rules", "Currency", "Rewards", "Delivery", "Measurement"];
+export function LoyaltyFlow({ eyebrow, title, steps, accent = "cyan", locale = "en" }: LoyaltyFlowProps) {
+  const labels =
+    locale === "es"
+      ? ["Conducta", "Reglas", "Moneda", "Premios", "Entrega", "Medición"]
+      : ["Behavior", "Rules", "Currency", "Rewards", "Delivery", "Measurement"];
   const tones = [
     {
       line: "bg-gradient-to-r from-[#e44c44] via-[#ff847d] to-transparent",
@@ -57,15 +62,14 @@ export function LoyaltyFlow({ eyebrow, title, steps, accent = "cyan" }: LoyaltyF
           {title}
         </h2>
 
-        <div className="mt-10 grid gap-4 lg:grid-cols-6">
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6 lg:gap-4">
           {labels.map((label, index) => (
+            <Reveal delay={index * 90} key={label}>
             <div
               className={cn(
-                "relative overflow-hidden rounded-[28px] border bg-white/5 p-5",
-                tones[index].border,
-                tones[index].glow
+                "lift relative overflow-hidden rounded-[20px] border bg-white/[0.04] p-5",
+                tones[index].border
               )}
-              key={label}
             >
               <div className={cn("absolute inset-x-0 top-0 h-1", tones[index].line)} />
               <div className="text-xs uppercase tracking-[0.22em] text-slate-400">0{index + 1}</div>
@@ -74,6 +78,7 @@ export function LoyaltyFlow({ eyebrow, title, steps, accent = "cyan" }: LoyaltyF
                 <div className="font-display text-xl font-semibold text-white">{label}</div>
               </div>
             </div>
+            </Reveal>
           ))}
         </div>
 

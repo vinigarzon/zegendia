@@ -35,16 +35,15 @@ export function SiteFooter({ content, locale }: SiteFooterProps) {
           "Costa Rica",
           "Panama",
           "Dominican Republic",
+          "Puerto Rico",
           "Colombia",
-          "Venezuela",
           "Ecuador",
           "Peru",
           "Bolivia",
           "Brazil",
           "Paraguay",
           "Chile",
-          "Argentina",
-          "Uruguay"
+          "Argentina"
         ]
       : [
           "México",
@@ -55,16 +54,15 @@ export function SiteFooter({ content, locale }: SiteFooterProps) {
           "Costa Rica",
           "Panamá",
           "República Dominicana",
+          "Puerto Rico",
           "Colombia",
-          "Venezuela",
           "Ecuador",
           "Perú",
           "Bolivia",
           "Brasil",
           "Paraguay",
           "Chile",
-          "Argentina",
-          "Uruguay"
+          "Argentina"
         ];
   const products = [
     {
@@ -73,12 +71,12 @@ export function SiteFooter({ content, locale }: SiteFooterProps) {
       label: "Zegendia"
     },
     {
-      href: "https://app.ohmyrewards.com",
+      href: locale === "en" ? "https://ohmyrewards.com" : "https://ohmyrewards.com/es",
       icon: "/images/brand/footer-oh-icon.png",
       label: "Oh My Rewards"
     },
     {
-      href: "https://puntosplus.com",
+      href: locale === "en" ? "https://puntosplus.com/en" : "https://puntosplus.com",
       icon: "/images/brand/footer-puntosplus-icon.png",
       label: "PuntosPlus"
     }

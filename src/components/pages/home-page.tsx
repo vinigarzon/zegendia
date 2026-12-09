@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { Reveal } from "@/components/motion/reveal";
 import { StructuredData } from "@/components/structured-data";
 import { BlogCard } from "@/components/sections/blog-card";
 import { CaseStudyCard } from "@/components/sections/case-study-card";
@@ -78,17 +79,17 @@ export async function HomePage({ locale }: { locale: Locale }) {
           {
             question: "Do I need to buy inventory or reward stock?",
             answer:
-              "No. That is one of our biggest advantages. With Oh My Rewards, you do not need to buy products in advance, fill warehouses, negotiate with providers, or manage deliveries. We can handle the catalog, providers, physical products, gift cards, top-ups, deliveries, and tracking across different LATAM countries."
+              "No. With Oh My Rewards you do not buy products in advance, fill warehouses or manage deliveries country by country. We source each physical reward locally when someone redeems it and deliver it with tracking in 17 Latin American countries."
           },
           {
             question: "Can I deliver physical rewards, not just points or digital coupons?",
             answer:
-              "Yes. Zegendia can operate physical rewards, digital gift cards, top-ups, premium products, corporate incentives, and custom catalogs. Oh My Rewards is designed specifically to solve the hardest part: turning points or benefits into real rewards delivered to the end user."
+              "Yes. That is exactly what Oh My Rewards does: it turns points or benefits into physical rewards delivered to the member's door. The catalog has more than 4,000 rewards across 17 countries, priced in US dollars."
           },
           {
             question: "Is launching a loyalty program expensive?",
             answer:
-              "Not necessarily. In the past, a loyalty program could require costly development, inventory, providers, logistics, and months of work. With PuntosPlus, the idea is that a business can start from an accessible plan, beginning around US$49 per month, and grow over time according to its needs."
+              "Not necessarily. In the past, a loyalty program could require costly development, inventory, logistics and months of work. With PuntosPlus you start free with up to 100 participants, and paid plans start at US$49 per month as your program grows."
           },
           {
             question: "How long does it take to launch a customized platform?",
@@ -130,17 +131,17 @@ export async function HomePage({ locale }: { locale: Locale }) {
           {
             question: "¿Tengo que comprar inventario o stock de premios?",
             answer:
-              "No. Esa es una de nuestras mayores ventajas. Con Oh My Rewards, no necesitas comprar productos por adelantado, llenar bodegas, negociar con proveedores ni manejar entregas. Nosotros podemos encargarnos del catálogo, proveedores, productos físicos, gift cards, recargas, entregas y tracking en diferentes países de LATAM."
+              "No. Con Oh My Rewards no compras productos por adelantado, no llenas bodegas ni manejas entregas país por país. Proveemos cada premio físico de forma local cuando alguien lo canjea y lo entregamos con guía en 17 países de Latinoamérica."
           },
           {
             question: "¿Puedo entregar premios físicos, no solo puntos o cupones digitales?",
             answer:
-              "Sí. Zegendia puede operar premios físicos, gift cards digitales, recargas, productos premium, incentivos corporativos y catálogos personalizados. Oh My Rewards está diseñado justamente para resolver la parte más difícil: convertir puntos o beneficios en premios reales entregados al usuario final."
+              "Sí. Eso es justo lo que hace Oh My Rewards: convierte puntos o beneficios en premios físicos entregados en la puerta del participante. El catálogo tiene más de 4,000 premios en 17 países, con precios en dólares."
           },
           {
             question: "¿Es muy caro lanzar un programa de lealtad?",
             answer:
-              "No necesariamente. Antes, un programa de lealtad podía requerir desarrollo costoso, inventario, proveedores, logística y meses de trabajo. Con PuntosPlus, la idea es que una empresa pueda comenzar desde un plan accesible, desde aproximadamente US$49 al mes, y crecer según sus necesidades."
+              "No necesariamente. Antes, un programa de lealtad podía requerir desarrollo costoso, inventario, logística y meses de trabajo. Con PuntosPlus empiezas gratis con hasta 100 participantes, y los planes pagados arrancan en US$49 al mes a medida que tu programa crece."
           },
           {
             question: "¿Cuánto tiempo toma lanzar una plataforma personalizada?",
@@ -218,16 +219,19 @@ export async function HomePage({ locale }: { locale: Locale }) {
                 title={content.positioning.title}
               />
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                {audienceSupport.map((item) => (
-                  <div className="rounded-[26px] border border-white/10 bg-white/[0.04] p-5" key={item.title}>
-                    <div className="text-sm font-semibold text-white">{item.title}</div>
-                    <p className="mt-2 text-sm leading-7 text-slate-300">{item.text}</p>
-                  </div>
+                {audienceSupport.map((item, index) => (
+                  <Reveal delay={index * 100} key={item.title}>
+                    <div className="lift h-full rounded-[20px] border border-white/[0.08] bg-white/[0.035] p-5">
+                      <div className="text-sm font-semibold text-white">{item.title}</div>
+                      <p className="mt-2 text-sm leading-7 text-slate-300">{item.text}</p>
+                    </div>
+                  </Reveal>
                 ))}
               </div>
             </div>
 
-            <div className="relative min-h-[560px] overflow-hidden rounded-[36px] border border-white/10 sm:min-h-[620px] lg:max-w-[520px] lg:justify-self-end">
+            <Reveal className="lg:justify-self-end" from="right">
+            <div className="relative min-h-[560px] overflow-hidden rounded-[36px] border border-white/10 sm:min-h-[620px] lg:w-[520px] lg:max-w-full">
               <div className="absolute inset-0">
                 <Image
                   alt={locale === "en" ? "Audience activation background" : "Fondo de audiencias"}
@@ -267,6 +271,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
                 </div>
               </div>
             </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -283,8 +288,10 @@ export async function HomePage({ locale }: { locale: Locale }) {
             }
           />
           <div className="mt-10 grid gap-5 lg:grid-cols-3">
-            {content.productCards.map((card) => (
-              <ProductCard card={card} key={card.name} locale={locale} />
+            {content.productCards.map((card, index) => (
+              <Reveal className="h-full" delay={index * 110} from="scale" key={card.name}>
+                <ProductCard card={card} locale={locale} />
+              </Reveal>
             ))}
           </div>
         </div>
@@ -298,7 +305,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
         title={content.selector.title}
       />
 
-      <LoyaltyFlow accent="warm" eyebrow={content.flow.eyebrow} steps={content.flow.steps} title={content.flow.title} />
+      <LoyaltyFlow accent="warm" eyebrow={content.flow.eyebrow} locale={locale} steps={content.flow.steps} title={content.flow.title} />
 
       <section className="section-space">
         <div className="container-shell">
@@ -312,23 +319,24 @@ export async function HomePage({ locale }: { locale: Locale }) {
             }
             description={
               locale === "en"
-                ? "Historic cases from the WordPress site now live inside the new experience: customer loyalty, employee rewards, distributor programs, fulfillment operations, and vertical community cases."
-                : "Casos históricos del WordPress ahora integrados en la nueva experiencia: loyalty para clientes, incentivos para empleados, programas de canal, fulfillment y verticales de comunidad."
+                ? "Programs we have designed and operated: customer loyalty, employee rewards, distributor programs, fulfillment operations, and vertical community cases."
+                : "Programas que hemos diseñado y operado: lealtad para clientes, incentivos para empleados, programas de canal, fulfillment y verticales de comunidad."
             }
           />
           <div className="mt-10 grid gap-5 xl:grid-cols-3">
-            {featuredCases.map((study) => (
+            {featuredCases.map((study, index) => (
+              <Reveal className="h-full" delay={(index % 3) * 100} key={study?.slug}>
               <CaseStudyCard
                 client={study?.client}
                 coverImage={study?.slug ? featuredCardImageOverrides[study.slug] ?? study.coverImage : study?.coverImage}
                 href={`${localePrefix}/case-studies/${study?.slug}`}
-                key={study?.slug}
                 locale={locale}
                 metrics={study?.metrics}
                 summary={study?.summary ?? ""}
                 tag={study?.sector ?? ""}
                 title={study?.title ?? ""}
               />
+              </Reveal>
             ))}
           </div>
           <div className="mt-8">
@@ -359,10 +367,12 @@ export async function HomePage({ locale }: { locale: Locale }) {
             title={content.ai.title}
           />
           <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {content.ai.bullets.map((bullet) => (
-              <div className="rounded-3xl border border-white/10 bg-white/5 p-5 text-sm leading-7 text-slate-300" key={bullet}>
-                {bullet}
-              </div>
+            {content.ai.bullets.map((bullet, index) => (
+              <Reveal delay={(index % 3) * 90} key={bullet}>
+                <div className="lift h-full rounded-[20px] border border-white/[0.08] bg-white/[0.035] p-5 text-sm leading-7 text-slate-300">
+                  {bullet}
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -385,8 +395,10 @@ export async function HomePage({ locale }: { locale: Locale }) {
             }
           />
           <div className="mt-10 grid gap-5 lg:grid-cols-3">
-            {latestPosts.map((post) => (
-              <BlogCard key={`${post.locale}-${post.slug}`} locale={locale} localePrefix={localePrefix} post={post} />
+            {latestPosts.map((post, index) => (
+              <Reveal className="h-full" delay={index * 100} key={`${post.locale}-${post.slug}`}>
+                <BlogCard locale={locale} localePrefix={localePrefix} post={post} />
+              </Reveal>
             ))}
           </div>
           <div className="mt-8">

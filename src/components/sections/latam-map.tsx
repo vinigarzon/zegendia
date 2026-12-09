@@ -1,5 +1,6 @@
 import Image from "next/image";
 
+import { Reveal } from "@/components/motion/reveal";
 import { getSectionKickerAccentClass, type AccentTone } from "@/lib/theme";
 import type { Locale } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -17,14 +18,14 @@ export function LatamMap({ locale, eyebrow, title, text, countries, accent = "cy
   const coverageHighlights =
     locale === "en"
       ? [
-          "18 LATAM countries",
-          "Physical and digital rewards",
-          "One regional operating layer"
+          "17 countries",
+          "Physical rewards",
+          "Sourced and delivered locally"
         ]
       : [
-          "18 países LATAM",
-          "Premios físicos y digitales",
-          "Una sola capa operativa regional"
+          "17 países",
+          "Premios físicos",
+          "Provistos y entregados en cada país"
         ];
 
   return (
@@ -47,12 +48,10 @@ export function LatamMap({ locale, eyebrow, title, text, countries, accent = "cy
                 </div>
               ))}
             </div>
-            <div className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="mt-8 grid grid-cols-2 gap-3 xl:grid-cols-3">
               {countries.map((country, index) => (
-                <div
-                  className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-slate-100 backdrop-blur-sm"
-                  key={country}
-                >
+                <Reveal delay={(index % 6) * 50} from="scale" key={country}>
+                <div className="flex h-full items-center gap-3 rounded-2xl border border-white/[0.08] bg-white/[0.03] px-4 py-3 text-sm text-slate-100">
                   <span
                     className={cn(
                       "h-2.5 w-2.5 shrink-0 rounded-full",
@@ -64,11 +63,13 @@ export function LatamMap({ locale, eyebrow, title, text, countries, accent = "cy
                   />
                   {country}
                 </div>
+                </Reveal>
               ))}
             </div>
           </div>
 
-          <div className="relative min-h-[460px] overflow-hidden rounded-[36px] border border-white/10 bg-[radial-gradient(circle_at_bottom,#152645_0%,#09111f_42%,#040816_100%)] sm:min-h-[540px] lg:min-h-[580px]">
+          <Reveal from="right">
+          <div className="relative min-h-[460px] overflow-hidden rounded-[28px] border border-white/[0.08] bg-[radial-gradient(circle_at_bottom,#152645_0%,#09111f_42%,#040816_100%)] sm:min-h-[540px] lg:min-h-[580px]">
             <div className="absolute inset-0 opacity-40">
               <div className="absolute -left-10 top-16 h-40 w-40 rounded-full bg-[#2e636b]/20 blur-3xl" />
               <div className="absolute -right-8 bottom-20 h-44 w-44 rounded-full bg-[#3d284c]/24 blur-3xl" />
@@ -86,6 +87,7 @@ export function LatamMap({ locale, eyebrow, title, text, countries, accent = "cy
               </div>
             </div>
           </div>
+          </Reveal>
         </div>
       </div>
     </section>
