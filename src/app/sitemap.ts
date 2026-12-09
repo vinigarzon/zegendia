@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { getSeedCaseStudies } from "@/lib/content";
 import { getAllBlogPosts } from "@/lib/blog";
+import { languageAlternates } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/utils";
 
 export const dynamic = "force-static";
@@ -36,6 +37,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...staticRoutes.map((route) => ({
       url: absoluteUrl(route),
+      alternates: { languages: languageAlternates(route) },
       changeFrequency: "weekly" as const,
       priority: route === "/" || route === "/en" ? 1 : 0.8
     })),
@@ -53,11 +55,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     ...casesEs.map((study) => ({
       url: absoluteUrl(`/case-studies/${study.slug}`),
+      alternates: { languages: languageAlternates(`/case-studies/${study.slug}`) },
       changeFrequency: "monthly" as const,
       priority: 0.75
     })),
     ...casesEn.map((study) => ({
       url: absoluteUrl(`/en/case-studies/${study.slug}`),
+      alternates: { languages: languageAlternates(`/en/case-studies/${study.slug}`) },
       changeFrequency: "monthly" as const,
       priority: 0.75
     }))

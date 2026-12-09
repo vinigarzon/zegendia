@@ -44,6 +44,9 @@ const LOCALIZED_STATIC_PATHS = new Set([
   "/products/puntosplus"
 ]);
 
+const CRAWLER_PATTERN =
+  /bot|crawl|spider|slurp|lighthouse|pagespeed|facebookexternalhit|whatsapp|linkedin|twitter|slack|telegram|discord|pinterest|embedly|preview/i;
+
 function getCookieValue(request: Request, name: string) {
   const cookieHeader = request.headers.get("cookie") || "";
   const match = cookieHeader.match(new RegExp(`(?:^|; )${name}=([^;]+)`));
@@ -111,6 +114,14 @@ export default function localeRouter(request: Request, context: EdgeContext) {
   }
 
   if (preferredLocale === "en" || preferredLocale === "es" || pathname.startsWith("/en")) {
+    return;
+  }
+
+  // Search engines and link previews must be able to read the Spanish pages. Googlebot crawls
+  // from the United States and, like most crawlers, sends no Accept-Language header; without
+  // this exception it was always redirected to /en and never saw the Spanish versions.
+  const userAgent = request.headers.get("user-agent") || "";
+  if (!request.headers.get("accept-language") || CRAWLER_PATTERN.test(userAgent)) {
     return;
   }
 
