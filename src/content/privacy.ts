@@ -26,7 +26,7 @@ export const PRIVACY: Record<Locale, PrivacyDoc> = {
       {
         title: "1. Quiénes somos",
         blocks: [
-          { p: "Zegendia diseña y opera programas de lealtad, incentivos y entrega de premios en Latinoamérica. Esta política cubre el sitio zegendia.com. Nuestros productos tienen la suya: [PuntosPlus](https://puntosplus.com/privacidad) y [Oh My Rewards](https://ohmyrewards.com/es/privacidad)." }
+          { p: "Zegendia diseña y opera programas de lealtad, incentivos y entrega de premios en Latinoamérica. Esta política cubre el sitio zegendia.com. Nuestros productos tienen la suya: [PuntosPlus](https://puntosplus.com/legal/privacidad) y [Oh My Rewards](https://ohmyrewards.com/es/privacidad)." }
         ]
       },
       {
