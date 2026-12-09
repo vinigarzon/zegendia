@@ -138,6 +138,11 @@
 
 /* ---------- Motion ---------- */
 
+/* Elements waiting to slide in from the side must not widen the page (sideways scroll on phones). */
+main {
+  overflow-x: clip;
+}
+
 /* Scroll reveals (components/motion/reveal.tsx). Content is visible by default. */
 .reveal[data-reveal="hidden"] {
   opacity: 0;
