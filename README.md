@@ -4,7 +4,7 @@ A bilingual Next.js marketing site and lightweight admin for the new Zegendia po
 
 - `Zegendia Core` for custom loyalty ecosystems
 - `Oh My Rewards` for regional rewards fulfillment in LATAM
-- `PuntosPlus` for the upcoming SaaS loyalty operating system
+- `PuntosPlus` for the SaaS loyalty software (live at puntosplus.com)
 
 The project is optimized for Netlify deployment and uses structured content plus a simple admin workflow for blog posts and leads.
 

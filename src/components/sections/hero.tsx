@@ -29,19 +29,22 @@ export function Hero({ locale, eyebrow, title, text, ctas, proofStrip, spotlight
             alt: "Zegendia Core",
             logo: "/images/brand/zegendia-logo.png",
             widthClass: "w-[190px]",
-            description: "Custom loyalty strategy, enterprise design, and programs built around real business logic."
+            description: "Custom loyalty strategy, enterprise design, and programs built around real business logic.",
+            href: "/en/products"
           },
           {
             alt: "Oh My Rewards",
             logo: "/images/brand/oh-2.svg",
             widthClass: "w-[136px]",
-            description: "Regional reward fulfillment, unified catalog, and real operational execution."
+            description: "Physical rewards sourced and delivered in 17 countries, through a single API.",
+            href: "https://ohmyrewards.com"
           },
           {
             alt: "PuntosPlus",
             logo: "/images/brand/puntosplus-logo-white.png",
             widthClass: "w-[220px]",
-            description: "Loyalty software to launch, manage, and scale programs with speed."
+            description: "Loyalty software to launch your program in 30 minutes, with no coding.",
+            href: "https://puntosplus.com/en"
           }
         ]
       : [
@@ -49,19 +52,22 @@ export function Hero({ locale, eyebrow, title, text, ctas, proofStrip, spotlight
             alt: "Zegendia Core",
             logo: "/images/brand/zegendia-logo.png",
             widthClass: "w-[190px]",
-            description: "Estrategia loyalty a la medida, diseño enterprise y programas construidos sobre lógica real de negocio."
+            description: "Estrategia loyalty a la medida, diseño enterprise y programas construidos sobre lógica real de negocio.",
+            href: "/products"
           },
           {
             alt: "Oh My Rewards",
             logo: "/images/brand/oh-2.svg",
             widthClass: "w-[136px]",
-            description: "Fulfillment regional, catálogo unificado y operación real de premios."
+            description: "Premios físicos provistos y entregados en 17 países, con una sola API.",
+            href: "https://ohmyrewards.com/es"
           },
           {
             alt: "PuntosPlus",
             logo: "/images/brand/puntosplus-logo-white.png",
             widthClass: "w-[220px]",
-            description: "Software de loyalty para lanzar, operar y escalar programas con velocidad."
+            description: "Software de lealtad para lanzar tu programa en 30 minutos, sin programar.",
+            href: "https://puntosplus.com"
           }
         ];
 
@@ -70,47 +76,49 @@ export function Hero({ locale, eyebrow, title, text, ctas, proofStrip, spotlight
       <div className="container-shell">
         <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
           <div>
-            <div className={cn("section-kicker", getSectionKickerAccentClass(accent))}>
+            <div className={cn("rise-in section-kicker", getSectionKickerAccentClass(accent))}>
               <Sparkles className="h-3.5 w-3.5" />
               {eyebrow}
             </div>
-            <h1 className="headline-balance max-w-4xl font-display text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl">
+            <h1
+              className="rise-in headline-balance max-w-4xl font-display text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl"
+              style={{ ["--rise-delay" as string]: "80ms" }}
+            >
               {title}
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl">{text}</p>
+            <p className="rise-in mt-6 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl" style={{ ["--rise-delay" as string]: "170ms" }}>
+              {text}
+            </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
-              {ctas.map((cta) => (
+            <div className="rise-in mt-8 flex flex-wrap gap-3" style={{ ["--rise-delay" as string]: "260ms" }}>
+              {ctas.map((cta, index) => (
                 <LinkButton
                   href={cta.href}
                   key={cta.href}
                   size="lg"
-                  variant={
-                    cta.href.includes("ohmyrewards")
-                      ? "brandWarm"
-                      : cta.href.includes("puntosplus")
-                        ? "brandGreen"
-                        : "default"
-                  }
+                  variant={index === 0 ? "brandWarm" : "secondary"}
                 >
+                  {index > 0 ? (
+                    <span
+                      className={cn("mr-2.5 h-2 w-2 rounded-full", cta.href.includes("puntosplus") ? "bg-[#6fbf3a]" : "bg-[#e44c44]")}
+                    />
+                  ) : null}
                   {cta.label}
                 </LinkButton>
               ))}
             </div>
 
-            <div className="mt-10 flex flex-wrap gap-3">
+            <div className="rise-in mt-10 flex flex-wrap gap-x-6 gap-y-3" style={{ ["--rise-delay" as string]: "350ms" }}>
               {proofStrip.map((item) => (
-                <div
-                  className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-200"
-                  key={item}
-                >
+                <div className="flex items-center gap-2.5 text-sm text-slate-300" key={item}>
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#78d5d7]" />
                   {item}
                 </div>
               ))}
             </div>
           </div>
 
-          <Card className="relative min-h-[680px] overflow-hidden border-white/10">
+          <Card className="rise-in relative min-h-[680px] overflow-hidden border-white/10" style={{ ["--rise-delay" as string]: "220ms" }}>
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(228,76,68,0.16),transparent_34%),radial-gradient(circle_at_bottom_right,rgba(84,156,36,0.14),transparent_30%),linear-gradient(180deg,rgba(4,8,22,0.12),rgba(4,8,22,0.7))]" />
             <div className="absolute inset-0">
               <Image
@@ -141,12 +149,17 @@ export function Hero({ locale, eyebrow, title, text, ctas, proofStrip, spotlight
 
                 <div className="grid gap-3">
                   {ecosystemLayers.map((layer) => (
-                    <div className="border border-white/10 bg-[#07101f]/62 p-4 backdrop-blur-sm" key={layer.alt}>
+                    <a
+                      className="lift block rounded-2xl border border-white/10 bg-[#07101f]/62 p-4 backdrop-blur-sm"
+                      href={layer.href}
+                      key={layer.alt}
+                      {...(layer.href.startsWith("http") ? { rel: "noreferrer", target: "_blank" } : {})}
+                    >
                       <div className={`relative h-8 ${layer.widthClass}`}>
                         <Image alt={layer.alt} className="object-contain object-left" fill sizes="220px" src={layer.logo} />
                       </div>
                       <div className="mt-3 text-sm leading-7 text-slate-300">{layer.description}</div>
-                    </div>
+                    </a>
                   ))}
                 </div>
               </div>

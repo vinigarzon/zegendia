@@ -2,7 +2,7 @@
   "overview": {
     "seo": {
       "title": "Productos | Zegendia",
-      "description": "Conoce el ecosistema Zegendia: lealtad a la medida, fulfillment regional con Oh My Rewards y PuntosPlus como software de loyalty para LATAM."
+      "description": "Conoce el ecosistema Zegendia: lealtad a la medida, entrega de premios con Oh My Rewards y PuntosPlus como software de lealtad para Latinoamérica."
     },
     "hero": {
       "eyebrow": "Ecosistema de productos",
@@ -24,167 +24,302 @@
       },
       {
         "name": "Oh My Rewards",
-        "status": "API + fulfillment",
-        "headline": "Tu motor regional de entrega de premios",
-        "description": "Para compañías que ya tienen su programa, app o sistema de puntos, pero necesitan una forma limpia de entregar recompensas físicas y digitales en LATAM.",
+        "status": "API + entrega de premios",
+        "headline": "Entrega de premios para programas que ya existen",
+        "description": "Para compañías que ya tienen su programa, app o sistema de puntos y necesitan entregar premios físicos en Latinoamérica.",
         "bullets": [
-          "Una API REST y un solo contrato",
-          "Catálogo regional con proveedores locales",
-          "Tracking, tickets y facturación consolidada",
-          "Ideal para banks, fintechs, loyalty apps y CRM rewards"
+          "Una API y un panel para tu equipo",
+          "Más de 4,000 premios en 17 países",
+          "Seguimiento de cada entrega",
+          "Cobro en dólares"
         ]
       },
       {
         "name": "PuntosPlus",
-        "status": "Software de loyalty",
-        "headline": "El loyalty operating system para LATAM",
-        "description": "SaaS multi-tenant para lanzar programas de lealtad, incentivos y engagement en menos de 30 minutos, empezando desde US$49/mes.",
+        "status": "Software de lealtad",
+        "headline": "Software de lealtad para Latinoamérica",
+        "description": "Lanza un programa de lealtad, incentivos o reconocimiento en 30 minutos, sin programar. Empiezas gratis con hasta 100 participantes.",
         "bullets": [
-          "Pensado para pymes y empresas en crecimiento",
-          "Modelo universal de participante",
-          "Configuración sin código",
-          "Construido desde casos reales de loyalty"
+          "Para negocios pequeños y empresas en crecimiento",
+          "Clientes, compradores, distribuidores, vendedores, colaboradores y comunidad",
+          "Premios con entrega a domicilio o los tuyos",
+          "En español, inglés y portugués"
         ]
       }
     ],
     "comparison": [
-      { "label": "Necesitas un programa completo a la medida", "recommended": "Zegendia Core" },
-      { "label": "Ya tienes loyalty y solo te falta rewards fulfillment", "recommended": "Oh My Rewards" },
-      { "label": "Quieres lanzar rápido con un presupuesto accesible", "recommended": "PuntosPlus" }
+      {
+        "label": "Necesitas un programa completo a la medida",
+        "recommended": "Zegendia Core"
+      },
+      {
+        "label": "Ya tienes un programa y solo te falta entregar los premios",
+        "recommended": "Oh My Rewards"
+      },
+      {
+        "label": "Quieres lanzar rápido y empezar gratis",
+        "recommended": "PuntosPlus"
+      }
     ]
   },
   "ohMyRewards": {
     "seo": {
-      "title": "Oh My Rewards | API de premios para Latinoamérica",
-      "description": "Oh My Rewards by Zegendia es una plataforma B2B de rewards fulfillment en LATAM: una API, un catálogo regional, tracking, soporte y facturación consolidada."
+      "title": "Oh My Rewards | Entrega de premios en Latinoamérica",
+      "description": "Oh My Rewards by Zegendia provee y entrega premios físicos en 17 países de Latinoamérica para programas de lealtad que ya existen: una API, un panel, seguimiento de cada envío y cobro en dólares."
     },
+    "site": "https://ohmyrewards.com/es",
     "hero": {
       "eyebrow": "Oh My Rewards by Zegendia",
-      "title": "Premios reales, en toda LATAM, con una sola API.",
-      "text": "Si ya tienes un programa de lealtad, cashback, banca de puntos, CRM rewards o incentivos internos, nosotros nos convertimos en tu motor regional de entrega de premios."
+      "title": "Tú manejas el programa. Nosotros entregamos el premio.",
+      "text": "Si ya tienes un programa de lealtad, cashback, puntos o incentivos, Oh My Rewards provee el premio de forma local en cada país y lo lleva hasta la puerta de tu participante."
     },
-    "pillars": [
-      {
-        "title": "Una API, un contrato, un catálogo regional",
-        "text": "Conecta una sola vez y reduce el caos de negociar proveedores, inventario, couriers y conciliación país por país."
-      },
-      {
-        "title": "Operación real, no solo un catálogo bonito",
-        "text": "Gestionamos proveedores locales, entregas, tracking, soporte, reintentos, incidencias y facturación consolidada mensual."
-      },
-      {
-        "title": "Diseñado para ecosistemas loyalty y fintech",
-        "text": "Funciona para bancos, retailers, telcos, aseguradoras, fintechs, apps de puntos, CRM rewards y programas de incentivos."
-      }
+    "points": [
+      "Tu programa conserva sus puntos, sus reglas y su marca. Oh My Rewards recibe el pedido cuando alguien canjea.",
+      "Más de 4,000 premios físicos en 17 países, con precios en dólares.",
+      "Tu equipo sigue cada entrega, conversa con nosotros y descarga sus facturas desde un panel."
     ],
-    "features": [
-      "Catálogo multi-país con productos físicos, gift cards y recargas",
-      "Selección dinámica de catálogo por país, categoría, subcategoría o marca",
-      "Modelo puntos vs. USD para que tu programa defina su propia economía",
-      "Portal tenant con dashboard, órdenes, reportes, facturación, usuarios y roles",
-      "API REST con API Key, webhooks firmados, sandbox y documentación OpenAPI",
-      "Tracking de órdenes, estados operativos, guías, carriers y soporte por ticket",
-      "Facturación mensual consolidada con detalle línea por línea",
-      "Notificaciones en tiempo real para nuevas órdenes, cambios de estado y alertas",
-      "Managed delivery con proveedores primarios, respaldo y monitoreo operativo",
-      "Price checker, categorización con IA, detección de duplicados y validación de imágenes",
-      "Seguridad con Row-Level Security, API keys rotables y auditoría de cambios",
-      "Tipos de cambio y costos de envío transparentes por país y subcategoría"
-    ],
-    "categories": [
-      "Recargas móviles",
-      "Gift cards digitales",
-      "Productos físicos",
-      "Rewards premium",
-      "Incentivos para empleados",
-      "Tecnología",
-      "Hogar",
-      "Belleza",
-      "Deportes",
-      "Juguetería",
-      "Moda",
-      "Electrodomésticos",
-      "Automotriz"
-    ],
-    "countries": ["México", "Guatemala", "Honduras", "El Salvador", "Nicaragua", "Costa Rica", "Panamá", "República Dominicana", "Colombia", "Venezuela", "Ecuador", "Perú", "Bolivia", "Brasil", "Paraguay", "Chile", "Argentina", "Uruguay"],
-    "developerBlocks": [
-      {
-        "title": "Para equipos de producto y tecnología",
-        "text": "Endpoints claros, sandbox, eventos vía webhook y un modelo operativo diseñado para integrarse con apps, core bancarios, ecommerce loyalty o CRM."
-      },
-      {
-        "title": "Para operaciones y finanzas",
-        "text": "Billing consolidado, seguimiento por orden, soporte centralizado y mejor visibilidad para la conciliación de múltiples países."
-      }
-    ],
+    "whoFor": {
+      "title": "Para compañías que ya tienen lealtad, cashback o puntos.",
+      "text": "Oh My Rewards no es otro sistema de puntos. Es la entrega: convierte el valor que tu gente acumuló en premios físicos puestos en su puerta, en Latinoamérica.",
+      "items": [
+        "Bancos y programas de puntos",
+        "Apps fintech con cashback o beneficios",
+        "Programas de recompensas de retail y e-commerce",
+        "Incentivos para colaboradores y canales comerciales"
+      ]
+    },
+    "how": {
+      "title": "Del canje a la puerta del participante",
+      "steps": [
+        {
+          "t": "Eliges países y premios",
+          "d": "Tu catálogo viene filtrado por los mercados que atiendes. Usas todo o eliges los premios que quieres ofrecer."
+        },
+        {
+          "t": "Te conectas por API",
+          "d": "Lees el catálogo con precios en dólares, mandas pedidos con tu propia referencia y recibes cada cambio de estado. Empiezas con una llave de prueba que no mueve nada real."
+        },
+        {
+          "t": "Tu participante canjea",
+          "d": "Los puntos, las reglas y la relación con tu gente siguen en tu programa. Nos mandas el pedido cuando lo apruebas."
+        },
+        {
+          "t": "Proveemos y entregamos",
+          "d": "Proveemos cada premio de forma local, en el país de destino, y lo entregamos con courier y número de guía."
+        },
+        {
+          "t": "Te enteras de todo",
+          "d": "Cada artículo le informa a tu sistema su estado, courier y enlace de rastreo. Las facturas llevan tu referencia para conciliar."
+        }
+      ]
+    },
+    "video": {
+      "title": "Míralo en menos de un minuto",
+      "text": "De la llave de API al premio en la puerta de tu participante.",
+      "play": "Reproducir el video",
+      "src": "/videos/oh-my-rewards/como-funciona-es.mp4",
+      "poster": "/videos/oh-my-rewards/como-funciona-es.jpg"
+    },
+    "panel": {
+      "title": "Lo que tu equipo tiene desde el primer día",
+      "text": "Un panel propio y una API. Sin archivos de ida y vuelta.",
+      "items": [
+        {
+          "t": "Catálogo por país",
+          "d": "Eliges qué premios puede canjear tu programa en cada mercado. Los precios están en dólares y se revisan cada noche."
+        },
+        {
+          "t": "Pedidos con tu referencia",
+          "d": "Cada pedido lleva el número de tu programa, para que tu equipo y el nuestro hablen de lo mismo."
+        },
+        {
+          "t": "Seguimiento de cada entrega",
+          "d": "Cada artículo muestra su estado y su guía: recibido, provisto en el país, en camino y entregado."
+        },
+        {
+          "t": "Mensajes y facturas",
+          "d": "Las conversaciones con nuestro equipo y cada factura quedan en un solo lugar."
+        },
+        {
+          "t": "API y avisos automáticos",
+          "d": "Tu sistema recibe cada cambio de estado en el momento. Pruebas la integración con una llave que no mueve nada real."
+        },
+        {
+          "t": "Cobro en dólares",
+          "d": "Prepago, saldo a favor o crédito, según lo que acordemos con tu empresa."
+        }
+      ]
+    },
+    "coverage": {
+      "title": "17 países, un solo proveedor.",
+      "text": "Mantienes una integración y una relación comercial. Nosotros proveemos y entregamos el premio de forma local en cada país.",
+      "countries": [
+        "México",
+        "Guatemala",
+        "Honduras",
+        "El Salvador",
+        "Nicaragua",
+        "Costa Rica",
+        "Panamá",
+        "República Dominicana",
+        "Puerto Rico",
+        "Colombia",
+        "Ecuador",
+        "Perú",
+        "Bolivia",
+        "Brasil",
+        "Paraguay",
+        "Chile",
+        "Argentina"
+      ]
+    },
     "cta": {
-      "title": "Si tu loyalty ya existe, nosotros entregamos el reward.",
-      "text": "No necesitas reconstruir tu programa. Necesitas una capa regional confiable para cumplir la promesa del canje.",
-      "primary": { "label": "Abrir plataforma", "href": "https://app.ohmyrewards.com" },
-      "secondary": { "label": "Hablar de la API", "href": "/contact" }
+      "title": "Si tu programa ya existe, nosotros entregamos el premio.",
+      "text": "No necesitas reconstruir tu programa. Necesitas quién cumpla la promesa del canje en cada país.",
+      "primary": {
+        "label": "Ir a ohmyrewards.com",
+        "href": "https://ohmyrewards.com/es"
+      },
+      "secondary": {
+        "label": "Hablar con el equipo",
+        "href": "/contact"
+      }
     }
   },
   "puntosPlus": {
     "seo": {
-      "title": "PuntosPlus | Software de lealtad para LATAM",
-      "description": "PuntosPlus es el loyalty operating system de Zegendia para lanzar programas de lealtad, incentivos, puntos, recompensas y engagement en LATAM sin código."
+      "title": "PuntosPlus | Software de lealtad para Latinoamérica",
+      "description": "PuntosPlus es el software de lealtad de Zegendia: arma tu programa en 30 minutos, sin programar, con premios que llegan a la puerta. Gratis hasta 100 participantes."
     },
+    "site": "https://puntosplus.com",
+    "pricing": "https://puntosplus.com/precios",
     "hero": {
       "eyebrow": "PuntosPlus",
-      "title": "Fideliza lo que quieras. Como quieras. Cuando quieras.",
-      "text": "PuntosPlus es el loyalty operating system para LATAM: un motor configurable para lanzar programas de puntos, incentivos, recompensas, gamificación y engagement en menos de 30 minutos."
+      "title": "Fideliza a tu gente en 30 minutos.",
+      "text": "PuntosPlus es la plataforma de fidelización para Latinoamérica: puntos, retos y premios que llegan a la puerta. Respondes unas preguntas sobre tu negocio y tu programa queda armado, sin programar."
     },
     "highlights": [
-      "Desde US$49/mes",
-      "Lanzamiento en 30 minutos",
-      "Sin código",
-      "Participante universal",
-      "B2C, B2B, canales, equipos, empleados y comunidades"
+      "Gratis hasta 100 participantes",
+      "Sin tarjeta y sin programar",
+      "Premios con entrega a domicilio",
+      "Español, inglés y portugués"
     ],
-    "primitives": [
-      { "name": "Audience", "description": "A quién quieres mover: clientes, compradores, equipos, empleados o aliados." },
-      { "name": "Behavior", "description": "Qué acción quieres incentivar: comprar, volver, recomendar, aprender o vender más." },
-      { "name": "Currency", "description": "Qué se acumula: puntos, monedas, créditos, estrellas o cashback interno." },
-      { "name": "Rule", "description": "Cómo se gana, pierde o multiplica valor." },
-      { "name": "Reward", "description": "Qué se puede redimir: premios físicos, digitales, perks o beneficios." },
-      { "name": "Control", "description": "Qué límites, aprobaciones y reglas de fraude necesitas." },
-      { "name": "Experience", "description": "Cómo vive el usuario el programa: portal, app, campañas, mensajes y gamificación." },
-      { "name": "Measurement", "description": "Cómo sabes si el programa está funcionando: activación, redención, recurrencia y ROI." }
-    ],
-    "whoFor": [
-      "Clientes B2C de retail, restaurantes, gimnasios y e-commerce",
-      "Compradores B2B, distribuidores, resellers, dealers y franquiciados",
-      "Fuerzas comerciales internas, vendedores externos y promotores",
-      "Empleados, equipos, áreas de RRHH y programas de cultura",
-      "Comunidades, referidores, influencers, aliados y afiliados"
-    ],
-    "plans": [
-      {
-        "name": "Starter",
-        "price": "Desde US$49/mes",
-        "items": ["1 plantilla activa", "1 moneda", "Portal base", "Marketplace digital inicial"]
-      },
-      {
-        "name": "Pro",
-        "price": "US$79/mes",
-        "items": ["Hasta 3 plantillas", "5 sucursales", "Gamificación", "Integraciones POS/ecommerce"]
-      },
-      {
-        "name": "Business",
-        "price": "US$199/mes",
-        "items": ["Plantillas ilimitadas", "Catálogo físico + marketplace", "Dominio propio", "Soporte prioritario"]
-      },
-      {
-        "name": "Enterprise",
-        "price": "A medida",
-        "items": ["Multi-país", "SSO", "SLA", "Integraciones y manager dedicado"]
-      }
-    ],
+    "audiences": {
+      "title": "Una plataforma. Siete públicos.",
+      "text": "Elige a quién quieres motivar. El programa se arma para esa gente.",
+      "items": [
+        "Clientes",
+        "Empresas que te compran",
+        "Distribuidores",
+        "Vendedores",
+        "Afiliados",
+        "Colaboradores",
+        "Comunidad"
+      ]
+    },
+    "how": {
+      "title": "Cómo se lanza un programa",
+      "steps": [
+        {
+          "t": "Respondes unas preguntas",
+          "d": "A quién premias, por qué y con qué. En español y sin tecnicismos."
+        },
+        {
+          "t": "Tu programa queda armado",
+          "d": "Con sus reglas, sus premios y su portal, listo para ajustar a tu gusto."
+        },
+        {
+          "t": "Tu gente gana y canjea",
+          "d": "Entran a su portal, ven sus puntos y piden su premio. Tú miras los resultados."
+        }
+      ]
+    },
+    "features": {
+      "title": "Lo que PuntosPlus te da",
+      "items": [
+        {
+          "t": "Puntos, niveles e insignias",
+          "d": "Cada compra o acción suma. Quien más vuelve, más gana."
+        },
+        {
+          "t": "43 promociones listas",
+          "d": "Doble puntos de fin de semana, bono de cumpleaños, referidos, retos del mes y más, listas para activar."
+        },
+        {
+          "t": "Premios sin inventario",
+          "d": "Un catálogo con entrega a domicilio en 17 países. Pagas un premio solo cuando alguien lo canjea. También puedes dar premios propios."
+        },
+        {
+          "t": "Canje con control",
+          "d": "Cada canje lo confirma tu cliente con su código. Si algo se sale de lo normal, te avisamos."
+        },
+        {
+          "t": "Tus ventas entran solas",
+          "d": "Con un Excel o conectando tu sistema de ventas."
+        },
+        {
+          "t": "Indicadores claros",
+          "d": "Ves quién vuelve, cuánto gasta y cuándo el programa se paga solo."
+        }
+      ]
+    },
+    "plans": {
+      "title": "Empieza gratis. Crece cuando quieras.",
+      "note": "Precios en dólares al 9 de diciembre de 2026. Los vigentes y el detalle de cada plan están en puntosplus.com.",
+      "link": "Ver qué incluye cada plan",
+      "items": [
+        {
+          "name": "Free",
+          "price": "US$0",
+          "items": [
+            "Hasta 100 participantes",
+            "1 programa",
+            "Catálogo de premios y premios propios",
+            "Niveles, insignias y referidos"
+          ]
+        },
+        {
+          "name": "Starter",
+          "price": "US$49 al mes",
+          "items": [
+            "Hasta 5,000 participantes",
+            "3 programas",
+            "Campañas de puntos, retos y ranking",
+            "Tus colores e integración con tu sistema de ventas"
+          ]
+        },
+        {
+          "name": "Pro",
+          "price": "US$199 al mes",
+          "items": [
+            "Hasta 50,000 participantes",
+            "10 programas",
+            "Indicadores de lealtad y proyección de retorno",
+            "Dominio propio y soporte prioritario"
+          ]
+        },
+        {
+          "name": "Enterprise",
+          "price": "A medida",
+          "items": [
+            "Más capacidad",
+            "Premios de varios países",
+            "Soporte dedicado"
+          ]
+        }
+      ]
+    },
     "cta": {
-      "title": "Construido desde casos reales, no desde teoría.",
-      "text": "PuntosPlus nace de años operando programas de loyalty en la región. Por eso no empieza como una app genérica, sino como un sistema pensado para realidades LATAM.",
-      "primary": { "label": "Ir a PuntosPlus", "href": "https://puntosplus.com" },
-      "secondary": { "label": "Ver casos aplicados", "href": "/case-studies" }
+      "title": "Tu programa de lealtad puede estar listo hoy.",
+      "text": "Empiezas gratis y sin tarjeta. Si tu operación necesita algo a la medida, lo diseñamos contigo desde Zegendia.",
+      "primary": {
+        "label": "Empezar gratis en PuntosPlus",
+        "href": "https://puntosplus.com"
+      },
+      "secondary": {
+        "label": "Hablar con el equipo",
+        "href": "/contact"
+      }
     }
   }
 }

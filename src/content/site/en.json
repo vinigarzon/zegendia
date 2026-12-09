@@ -2,17 +2,35 @@
   "meta": {
     "siteName": "Zegendia",
     "defaultTitle": "Zegendia | Loyalty and rewards systems for Latin America",
-    "defaultDescription": "Zegendia designs loyalty, rewards, gamification, and fulfillment systems for customers, teams, channels, and communities across Latin America.",
+    "defaultDescription": "Zegendia designs loyalty programs, software and reward delivery for customers, teams, channels and communities across Latin America.",
     "shortTagline": "The new loyalty infrastructure for LATAM.",
     "localeLabel": "EN"
   },
   "nav": [
-    { "label": "Home", "href": "/en" },
-    { "label": "About", "href": "/en/about" },
-    { "label": "Products", "href": "/en/products" },
-    { "label": "Case Studies", "href": "/en/case-studies" },
-    { "label": "Blog", "href": "/en/blog" },
-    { "label": "Contact", "href": "/en/contact" }
+    {
+      "label": "Home",
+      "href": "/en"
+    },
+    {
+      "label": "About",
+      "href": "/en/about"
+    },
+    {
+      "label": "Products",
+      "href": "/en/products"
+    },
+    {
+      "label": "Case Studies",
+      "href": "/en/case-studies"
+    },
+    {
+      "label": "Blog",
+      "href": "/en/blog"
+    },
+    {
+      "label": "Contact",
+      "href": "/en/contact"
+    }
   ],
   "footer": {
     "description": "We build loyalty, incentive, and rewards systems with regional execution, operational discipline, and technology built for growth.",
@@ -20,42 +38,88 @@
       {
         "title": "Explore",
         "links": [
-          { "label": "Home", "href": "/en" },
-          { "label": "Products", "href": "/en/products" },
-          { "label": "Oh My Rewards", "href": "https://app.ohmyrewards.com" },
-          { "label": "PuntosPlus", "href": "https://puntosplus.com" }
+          {
+            "label": "Home",
+            "href": "/en"
+          },
+          {
+            "label": "Products",
+            "href": "/en/products"
+          },
+          {
+            "label": "Oh My Rewards",
+            "href": "https://ohmyrewards.com"
+          },
+          {
+            "label": "PuntosPlus",
+            "href": "https://puntosplus.com/en"
+          }
         ]
       },
       {
         "title": "Portfolio",
         "links": [
-          { "label": "About", "href": "/en/about" },
-          { "label": "Case studies", "href": "/en/case-studies" },
-          { "label": "Club Santa Lucía", "href": "/en/case-studies/club-santa-lucia" },
-          { "label": "Blog", "href": "/en/blog" },
-          { "label": "Contact", "href": "/en/contact" }
+          {
+            "label": "About",
+            "href": "/en/about"
+          },
+          {
+            "label": "Case studies",
+            "href": "/en/case-studies"
+          },
+          {
+            "label": "Club Santa Lucía",
+            "href": "/en/case-studies/club-santa-lucia"
+          },
+          {
+            "label": "Blog",
+            "href": "/en/blog"
+          },
+          {
+            "label": "Contact",
+            "href": "/en/contact"
+          }
         ]
       }
     ],
     "contactCards": [
       {
         "market": "Panama",
-        "detail": ["Street Punta Colon, 43th Floor", "Panama City", "+507 833 7327", "info@zegendia.com"]
+        "detail": [
+          "Street Punta Colon, 43th Floor",
+          "Panama City",
+          "+507 833 7327",
+          "info@zegendia.com"
+        ]
       },
       {
         "market": "Mexico",
-        "detail": ["Av. Cuauhtémoc 1040, CDMX", "Torre Acora, 03020", "+52 55 8526 3044", "mexico@zegendia.com"]
+        "detail": [
+          "Av. Cuauhtémoc 1040, CDMX",
+          "Torre Acora, 03020",
+          "+52 55 8526 3044",
+          "mexico@zegendia.com"
+        ]
       },
       {
         "market": "United States",
-        "detail": ["110 North Wacker Drive", "Chicago, IL 60606", "+1 312 820 4788", "us@zegendia.com"]
+        "detail": [
+          "110 North Wacker Drive",
+          "Chicago, IL 60606",
+          "+1 312 820 4788",
+          "us@zegendia.com"
+        ]
       },
       {
         "market": "LATAM coverage",
-        "detail": ["Physical and digital rewards across Latin America.", "We coordinate providers, delivery, support, and reconciliation under one regional model.", "Coverage adapts by country, reward category, and each program’s operating scope."]
+        "detail": [
+          "Physical rewards sourced and delivered locally in 17 Latin American countries.",
+          "We coordinate delivery, tracking and support under one regional model.",
+          "Coverage adapts by country, reward category and the scope of each program."
+        ]
       }
     ],
-    "legal": "© Zegendia. Loyalty programs, rewards fulfillment, and software for Latin America."
+    "legal": "© Zegendia. Loyalty programs, reward delivery and software for Latin America."
   },
   "common": {
     "primaryCta": "Build my loyalty program",
@@ -69,27 +133,36 @@
   },
   "home": {
     "seo": {
-      "title": "Zegendia | Loyalty, rewards, and fulfillment for Latin America",
-      "description": "We design loyalty programs, incentive platforms, and regional rewards fulfillment for customers, teams, channels, and communities across LATAM."
+      "title": "Zegendia | Loyalty, rewards and software for Latin America",
+      "description": "We design loyalty programs, the software to launch them and physical reward delivery in 17 countries for customers, teams, channels and communities across Latin America."
     },
     "hero": {
       "eyebrow": "Zegendia ecosystem",
       "headline": "The new loyalty infrastructure for LATAM.",
-      "subheadline": "Zegendia builds loyalty, rewards, gamification, and fulfillment systems for customers, companies, channels, teams, and communities across Latin America.",
+      "subheadline": "Zegendia builds loyalty programs, the software to run them and reward delivery for customers, companies, channels, teams and communities across Latin America.",
       "ctas": [
-        { "label": "Build my loyalty program", "href": "/en/contact" },
-        { "label": "Open Oh My Rewards", "href": "https://app.ohmyrewards.com" },
-        { "label": "Go to PuntosPlus", "href": "https://puntosplus.com" }
+        {
+          "label": "Build my loyalty program",
+          "href": "/en/contact"
+        },
+        {
+          "label": "Explore Oh My Rewards",
+          "href": "https://ohmyrewards.com"
+        },
+        {
+          "label": "Go to PuntosPlus",
+          "href": "https://puntosplus.com/en"
+        }
       ],
       "proofStrip": [
         "20+ years of experience",
         "Regional LATAM coverage",
         "B2B, B2C, and employee programs",
-        "Physical and digital rewards"
+        "Rewards delivered in 17 countries"
       ],
       "spotlight": {
         "title": "Three layers, one regional operation",
-        "text": "Custom design, fast-launch software, and rewards fulfillment connected inside the same ecosystem."
+        "text": "Custom design, launch-ready software and reward delivery, connected inside the same ecosystem."
       }
     },
     "positioning": {
@@ -118,16 +191,16 @@
       },
       {
         "name": "Oh My Rewards",
-        "title": "Regional rewards fulfillment through one API",
-        "description": "Connect your existing loyalty stack and deliver mobile top-ups, gift cards, and physical rewards in LATAM without managing stock, couriers, or country-by-country integrations.",
-        "href": "https://app.ohmyrewards.com",
-        "eyebrow": "API + fulfillment"
+        "title": "Reward delivery through a single API",
+        "description": "Connect your current program and deliver physical rewards in 17 Latin American countries, without managing stock, carriers or country-by-country integrations.",
+        "href": "https://ohmyrewards.com",
+        "eyebrow": "API + reward delivery"
       },
       {
         "name": "PuntosPlus",
-        "title": "Launch a program in minutes",
-        "description": "The loyalty operating system for SMEs and growth-stage companies that want to motivate customers, buyers, teams, or channels without technical complexity.",
-        "href": "https://puntosplus.com",
+        "title": "Launch your program in 30 minutes",
+        "description": "Loyalty software for small businesses and growing companies that want to motivate customers, buyers, teams or channels without coding. Free up to 100 participants.",
+        "href": "https://puntosplus.com/en",
         "eyebrow": "Loyalty software"
       }
     ],
@@ -149,7 +222,7 @@
         "distributors": {
           "label": "Distributors",
           "recommendedProduct": "Zegendia Core + Oh My Rewards",
-          "explanation": "We can design the program and also operate regional reward delivery with visibility, support, and monthly reconciliation."
+          "explanation": "We can design the program and also source and deliver the rewards in each country, with tracking on every shipment."
         },
         "sales": {
           "label": "Sales teams",
@@ -159,7 +232,7 @@
         "employees": {
           "label": "Employees",
           "recommendedProduct": "PuntosPlus or Zegendia Core",
-          "explanation": "Recognition, anniversaries, internal campaigns, and physical or digital rewards with regional tracking."
+          "explanation": "Recognition, anniversaries, internal campaigns and physical rewards with tracking in every country."
         },
         "communities": {
           "label": "Communities",
@@ -169,7 +242,7 @@
         "existing": {
           "label": "Existing loyalty users",
           "recommendedProduct": "Oh My Rewards",
-          "explanation": "If you already have points, cashback, or loyalty and only need real rewards in LATAM, one API is the cleanest path."
+          "explanation": "If you already have points, cashback or a loyalty program and only need physical rewards delivered across Latin America, we connect you through one API."
         }
       }
     },
@@ -185,9 +258,27 @@
     },
     "latam": {
       "eyebrow": "Regional coverage",
-      "title": "Real rewards across LATAM.",
-      "text": "Zegendia works with regional providers, catalogs, and delivery capabilities so your program does not rely on an improvised chain in every market.",
-      "countries": ["Mexico", "Guatemala", "Honduras", "El Salvador", "Nicaragua", "Costa Rica", "Panama", "Dominican Republic", "Colombia", "Venezuela", "Ecuador", "Peru", "Bolivia", "Brazil", "Paraguay", "Chile", "Argentina", "Uruguay"]
+      "title": "Real rewards, in 17 countries.",
+      "text": "Zegendia sources and delivers physical rewards locally in each country, so your program does not depend on an improvised chain in every market.",
+      "countries": [
+        "Mexico",
+        "Guatemala",
+        "Honduras",
+        "El Salvador",
+        "Nicaragua",
+        "Costa Rica",
+        "Panama",
+        "Dominican Republic",
+        "Puerto Rico",
+        "Colombia",
+        "Ecuador",
+        "Peru",
+        "Bolivia",
+        "Brazil",
+        "Paraguay",
+        "Chile",
+        "Argentina"
+      ]
     },
     "ai": {
       "eyebrow": "AI + loyalty",
@@ -202,21 +293,36 @@
       ]
     },
     "stats": [
-      { "label": "Years of experience", "value": "20+" },
-      { "label": "Corporate clients served", "value": "500+" },
-      { "label": "LATAM markets covered", "value": "20" }
+      {
+        "label": "Years of experience",
+        "value": "20+"
+      },
+      {
+        "label": "Corporate clients served",
+        "value": "500+"
+      },
+      {
+        "label": "Countries with reward delivery",
+        "value": "17"
+      }
     ],
     "cta": {
       "title": "We design loyalty programs for very different business models.",
       "text": "If there is a behavior you want to motivate, we can turn it into rules, benefits, rewards, and measurable operations, from growing companies to organizations with regional scale.",
-      "primary": { "label": "Talk to Zegendia", "href": "/en/contact" },
-      "secondary": { "label": "See the portfolio", "href": "/en/case-studies" }
+      "primary": {
+        "label": "Talk to Zegendia",
+        "href": "/en/contact"
+      },
+      "secondary": {
+        "label": "See the portfolio",
+        "href": "/en/case-studies"
+      }
     }
   },
   "about": {
     "seo": {
       "title": "About | Zegendia",
-      "description": "Discover Zegendia's evolution: real loyalty experience, regional reward operations, and a new SaaS vision for Latin America."
+      "description": "Discover how Zegendia evolved: experience in loyalty programs, reward delivery across the region and its own software for Latin America."
     },
     "hero": {
       "eyebrow": "Who we are",
@@ -224,19 +330,28 @@
       "text": "Zegendia was built from execution: programs, catalogs, integrations, fulfillment, campaigns, and support across multiple Latin American markets."
     },
     "story": [
-      "For years, Zegendia helped brands turn customers and employees into fans through loyalty programs, gamification, rewards catalogs, and gift cards.",
+      "For years, Zegendia helped brands turn customers and employees into fans through loyalty programs, gamification and rewards catalogs.",
       "That operational work created a difficult advantage to replicate: understanding how programs behave in the real world, where they break, how to scale logistics, and what users expect when they redeem a reward.",
-      "Today that experience is organized into three connected lines: Zegendia Core for custom projects, Oh My Rewards for regional rewards fulfillment, and PuntosPlus as the loyalty operating system for LATAM."
+      "Today that experience is organized in three connected lines: Zegendia Core for custom projects, Oh My Rewards for reward delivery in 17 countries, and PuntosPlus as loyalty software for Latin America."
     ],
     "highlights": [
-      { "label": "Years building programs", "value": "20+" },
-      { "label": "Corporate clients", "value": "500+" },
-      { "label": "LATAM markets", "value": "20" }
+      {
+        "label": "Years building programs",
+        "value": "20+"
+      },
+      {
+        "label": "Corporate clients",
+        "value": "500+"
+      },
+      {
+        "label": "Countries with reward delivery",
+        "value": "17"
+      }
     ],
     "capabilityIntro": {
       "eyebrow": "How we operate",
       "title": "Zegendia's edge is not only software. It is the combination of strategy, operations, and regional execution.",
-      "text": "We design loyalty models for complex realities: multiple audiences, commercial rules, physical and digital rewards, local providers, integrations, and operational follow-through."
+      "text": "We design loyalty models for complex realities: multiple audiences, commercial rules, physical rewards delivered in each country, integrations, and operational follow-through."
     },
     "capabilities": [
       {
@@ -244,8 +359,8 @@
         "text": "We structure programs for customers, channels, teams, distributors, or communities with rules tied to measurable commercial objectives."
       },
       {
-        "title": "Regional rewards and fulfillment operations",
-        "text": "We coordinate catalogs, providers, deliveries, support, and reconciliation so the redemption promise actually works across LATAM."
+        "title": "Rewards sourced and delivered in each country",
+        "text": "We source rewards locally and coordinate delivery, tracking and support so the redemption promise is kept across Latin America."
       },
       {
         "title": "Product, APIs, and integrations",
@@ -270,58 +385,9 @@
       {
         "year": "Now",
         "title": "New ecosystem: Core + Oh My Rewards + PuntosPlus",
-        "text": "The same experience translated into a clearer architecture: consulting and custom builds, a regional API, and a SaaS layer built to operate loyalty in LATAM."
+        "text": "The same experience now takes a clearer shape: custom projects, an API to deliver rewards across the region and software ready to run loyalty programs."
       }
-    ],
-    "team": {
-      "eyebrow": "LATAM team",
-      "title": "A distributed regional team built to design, operate, and scale loyalty in real market conditions.",
-      "text": "Our team brings together strategy, product, technology, rewards operations, and client leadership to support loyalty programs with regional discipline and consistent execution across LATAM markets.",
-      "members": [
-        {
-          "name": "Valentina Rojas",
-          "role": "Regional Director of Loyalty Strategy",
-          "location": "Bogotá, Colombia",
-          "focus": "Program architecture, segmentation, value proposition, and loyalty journey design for enterprise accounts.",
-          "image": "/images/team/valentina-rojas.png"
-        },
-        {
-          "name": "Tomás Herrera",
-          "role": "Head of Rewards Operations",
-          "location": "Mexico City, Mexico",
-          "focus": "Catalogs, providers, SLAs, regional reconciliation, and the daily operation of physical and digital rewards.",
-          "image": "/images/team/tomas-herrera.png"
-        },
-        {
-          "name": "Mariana Costa",
-          "role": "Product Lead, PuntosPlus",
-          "location": "São Paulo, Brazil",
-          "focus": "SaaS roadmap, rule configuration, admin experience, and the evolution of the loyalty operating system.",
-          "image": "/images/team/mariana-costa.png"
-        },
-        {
-          "name": "Andrés Vega",
-          "role": "Engineering Lead, Integrations",
-          "location": "Lima, Peru",
-          "focus": "APIs, webhooks, security, and integrations with CRM, POS, ecommerce, and fintech systems across the region.",
-          "image": "/images/team/andres-vega.png"
-        },
-        {
-          "name": "Sofía Navarro",
-          "role": "Client Success & Program Growth",
-          "location": "Santiago, Chile",
-          "focus": "Onboarding, performance reviews, account expansion, and sustained program adoption by client teams.",
-          "image": "/images/team/sofia-navarro.png"
-        },
-        {
-          "name": "Camila Ortega",
-          "role": "Gamification & Campaign Design Manager",
-          "location": "Quito, Ecuador",
-          "focus": "Promotions, engagement mechanics, behavior-based activations, and campaign communication systems.",
-          "image": "/images/team/camila-ortega.png"
-        }
-      ]
-    }
+    ]
   },
   "contact": {
     "seo": {
@@ -331,15 +397,15 @@
     "hero": {
       "eyebrow": "Let's talk",
       "title": "Tell us what you want to move and we’ll tell you where to start.",
-      "text": "We can help you launch a full loyalty program, operate a regional rewards catalog, or connect your current system to real rewards across Latin America."
+      "text": "We can help you launch a full program, build it yourself with PuntosPlus, or connect your current system to physical rewards delivered across Latin America."
     },
     "introCards": [
       {
         "title": "What we do now",
         "lines": [
           "Custom programs",
-          "Rewards fulfillment through one API",
-          "SaaS architecture for PuntosPlus"
+          "Reward delivery through an API (Oh My Rewards)",
+          "Launch-ready loyalty software (PuntosPlus)"
         ]
       },
       {
@@ -356,23 +422,73 @@
       "title": "Let's design your next loyalty system",
       "description": "Complete the form and we’ll recommend the most logical path: PuntosPlus, Zegendia Core, or Oh My Rewards.",
       "objectives": [
-        { "label": "Customers", "value": "customers" },
-        { "label": "B2B buyers", "value": "buyers" },
-        { "label": "Distributors", "value": "distributors" },
-        { "label": "Sales team", "value": "sales" },
-        { "label": "Employees", "value": "employees" },
-        { "label": "Community", "value": "community" },
-        { "label": "I already have a loyalty program", "value": "existing-loyalty" },
-        { "label": "I only need rewards fulfillment", "value": "fulfillment-only" },
-        { "label": "Other", "value": "other" }
+        {
+          "label": "Customers",
+          "value": "customers"
+        },
+        {
+          "label": "B2B buyers",
+          "value": "buyers"
+        },
+        {
+          "label": "Distributors",
+          "value": "distributors"
+        },
+        {
+          "label": "Sales team",
+          "value": "sales"
+        },
+        {
+          "label": "Employees",
+          "value": "employees"
+        },
+        {
+          "label": "Community",
+          "value": "community"
+        },
+        {
+          "label": "I already have a loyalty program",
+          "value": "existing-loyalty"
+        },
+        {
+          "label": "I only need reward delivery",
+          "value": "fulfillment-only"
+        },
+        {
+          "label": "Other",
+          "value": "other"
+        }
       ],
       "sizes": [
-        { "label": "Small business", "value": "small-business" },
-        { "label": "Growing company", "value": "growing-company" },
-        { "label": "Enterprise", "value": "enterprise" },
-        { "label": "Bank / fintech / telco / retailer", "value": "regulated-enterprise" }
+        {
+          "label": "Small business",
+          "value": "small-business"
+        },
+        {
+          "label": "Growing company",
+          "value": "growing-company"
+        },
+        {
+          "label": "Enterprise",
+          "value": "enterprise"
+        },
+        {
+          "label": "Bank / fintech / telco / retailer",
+          "value": "regulated-enterprise"
+        }
       ],
-      "companyTypes": ["Retail", "CPG", "Distribution", "Fintech", "Bank", "Insurance", "Telco", "Healthcare", "Education", "Other"],
+      "companyTypes": [
+        "Retail",
+        "CPG",
+        "Distribution",
+        "Fintech",
+        "Bank",
+        "Insurance",
+        "Telco",
+        "Healthcare",
+        "Education",
+        "Other"
+      ],
       "successMessage": "Thank you. We received your request and the Zegendia team will reply shortly.",
       "errorMessage": "We could not send your request. Please try again in a few minutes."
     }

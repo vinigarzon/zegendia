@@ -18,15 +18,15 @@ export function ProductCard({ card, locale }: { card: ProductCardContent; locale
   const isExternal = isExternalHref(card.href);
   const label = isExternal
     ? locale === "en"
-      ? "Open platform"
-      : "Abrir plataforma"
+      ? "Visit the site"
+      : "Ir al sitio"
     : locale === "en"
       ? "Explore"
       : "Explorar";
   const logo = productLogos[card.name];
 
   return (
-    <Card className="h-full">
+    <Card className="lift h-full">
       <CardContent className="flex h-full flex-col justify-between gap-8">
         <div>
           {card.eyebrow ? <Badge className="mb-4">{card.eyebrow}</Badge> : null}
@@ -39,7 +39,7 @@ export function ProductCard({ card, locale }: { card: ProductCardContent; locale
               <Image alt={card.name} className="object-contain object-left" fill sizes="220px" src={logo.src} />
             </div>
           ) : null}
-          <div className="text-sm font-medium uppercase tracking-[0.18em] text-slate-400">{card.name}</div>
+          <div className="text-sm font-medium text-slate-400">{card.name}</div>
           <h3 className="mt-3 font-display text-2xl font-semibold text-white">{card.title}</h3>
           <p className="mt-4 text-sm leading-7 text-slate-300">{card.description}</p>
         </div>

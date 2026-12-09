@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/motion/reveal";
 import { getSectionKickerAccentClass, type AccentTone } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 
@@ -24,7 +25,7 @@ export function SectionHeading({
   const bodyColor = inverted ? "text-slate-300" : "text-slate-600";
 
   return (
-    <div className={alignment}>
+    <Reveal className={alignment}>
       {eyebrow ? (
         <div className={cn("section-kicker", kickerAlignment, getSectionKickerAccentClass(accent))}>{eyebrow}</div>
       ) : null}
@@ -34,6 +35,6 @@ export function SectionHeading({
       {description ? (
         <p className={`mt-5 text-base leading-8 sm:text-lg ${bodyColor}`}>{description}</p>
       ) : null}
-    </div>
+    </Reveal>
   );
 }

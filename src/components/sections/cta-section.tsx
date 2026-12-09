@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/motion/reveal";
 import { LinkButton } from "@/components/ui/button";
 import type { ButtonProps } from "@/components/ui/button";
 
@@ -20,7 +21,7 @@ export function CTASection({
 }: CTASectionProps) {
   return (
     <section className="section-space">
-      <div className="container-shell">
+      <Reveal className="container-shell" from="scale">
         <div className="overflow-hidden rounded-[36px] border border-white/10 bg-[radial-gradient(circle_at_top_left,rgba(50,214,255,0.22),transparent_22%),radial-gradient(circle_at_bottom_right,rgba(221,90,255,0.18),transparent_30%),linear-gradient(135deg,#091424_0%,#0d1730_44%,#071021_100%)] px-8 py-10 shadow-glow sm:px-10 sm:py-12">
           <div className="max-w-4xl">
             <h2 className="headline-balance font-display text-4xl font-semibold text-white sm:text-5xl">
@@ -37,7 +38,7 @@ export function CTASection({
             </div>
           </div>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }
