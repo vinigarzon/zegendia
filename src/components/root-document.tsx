@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 
 import "@/app/globals.css";
-import { CookieConsent } from "@/components/cookie-consent";
+import { GA_ID } from "@/lib/analytics";
 
 
 const display = localFont({
@@ -64,7 +65,14 @@ export function RootDocument({
     <html lang={lang} suppressHydrationWarning>
       <body className={`${display.variable} ${body.variable} font-body`}>
         {children}
-        <CookieConsent locale={lang} />
+        {/* Google Analytics, for every visit (see lib/analytics.ts). */}
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_ID}');`}
+        </Script>
       </body>
     </html>
   );

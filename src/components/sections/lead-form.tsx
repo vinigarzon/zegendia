@@ -204,7 +204,7 @@ export function LeadForm({ locale, formContent }: LeadFormProps) {
     }
 
     setStatus("success");
-    // Google Analytics (only with permission): contact form sent.
+    // Google Analytics: contact form sent.
     gaEvent("generate_lead", { lead_source: "contact_form" });
     setMessage(data.message ?? formContent.successMessage);
     setForm(initialState(locale));
