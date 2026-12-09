@@ -38,7 +38,8 @@ const body = localFont({
   ]
 });
 
-export const metadata: Metadata = {
+/** Shared by the two root layouts: `app/(es)/layout.tsx` and `app/en/layout.tsx`. */
+export const rootMetadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://www.zegendia.com"),
   title: "Zegendia",
   description: "Loyalty and rewards systems for Latin America.",
@@ -49,13 +50,19 @@ export const metadata: Metadata = {
   }
 };
 
-export default function RootLayout({
-  children
+/**
+ * The <html> document. There are two root layouts (one per language) so that each page
+ * declares its real language in `lang`; before, English pages were served as lang="es".
+ */
+export function RootDocument({
+  children,
+  lang
 }: Readonly<{
   children: React.ReactNode;
+  lang: "es" | "en";
 }>) {
   return (
-    <html lang="es" suppressHydrationWarning>
+    <html lang={lang} suppressHydrationWarning>
       <head>
         {/* Google tag (gtag.js) */}
         <Script
