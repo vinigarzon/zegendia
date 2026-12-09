@@ -10,6 +10,7 @@ import { CTASection } from "@/components/sections/cta-section";
 import { FAQSection } from "@/components/sections/faq-section";
 import { Hero } from "@/components/sections/hero";
 import { InteractiveSelector } from "@/components/sections/interactive-selector";
+import { INTRO_VIDEO_BASE, IntroVideo } from "@/components/sections/intro-video";
 import { LatamMap } from "@/components/sections/latam-map";
 import { LoyaltyFlow } from "@/components/sections/loyalty-flow";
 import { ProductCard } from "@/components/sections/product-card";
@@ -169,7 +170,34 @@ export async function HomePage({ locale }: { locale: Locale }) {
               "Zegendia no solo entrega software. Integramos estrategia, tecnología, premios, logística, experiencia regional en LATAM y capacidad operativa real. Podemos crear el programa, conectarlo con APIs, operar los premios, medir resultados y escalarlo. En pocas palabras: no solo te damos una plataforma; te ayudamos a que la lealtad funcione en la vida real."
           }
         ];
+  const introVideo =
+    locale === "en"
+      ? {
+          eyebrow: "Zegendia in one minute",
+          title: "Three ways to bring your customer back.",
+          text: "A loyalty program built around you, one that is ready in 30 minutes, or just the reward delivery for the program you already run.",
+          play: "Watch the video",
+          duration: "PT54S"
+        }
+      : {
+          eyebrow: "Zegendia en un minuto",
+          title: "Tres caminos para que tu cliente vuelva.",
+          text: "Un programa de lealtad a tu medida, uno listo en 30 minutos o solo la entrega de premios para el programa que ya tienes.",
+          play: "Ver el video",
+          duration: "PT52S"
+        };
   const structuredData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      name: introVideo.title,
+      description: introVideo.text,
+      thumbnailUrl: `https://www.zegendia.com${INTRO_VIDEO_BASE}/intro-${locale}-h.jpg`,
+      contentUrl: `https://www.zegendia.com${INTRO_VIDEO_BASE}/intro-${locale}-h.mp4`,
+      uploadDate: "2026-12-09",
+      duration: introVideo.duration,
+      inLanguage: locale
+    },
     {
       "@context": "https://schema.org",
       "@type": "Organization",
@@ -205,6 +233,17 @@ export async function HomePage({ locale }: { locale: Locale }) {
         text={content.hero.subheadline}
         title={content.hero.headline}
       />
+
+      <section className="pb-6 pt-4 sm:pb-10" id="video">
+        <div className="container-shell">
+          <div className="grid items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
+            <SectionHeading accent="warm" description={introVideo.text} eyebrow={introVideo.eyebrow} title={introVideo.title} />
+            <Reveal from="scale">
+              <IntroVideo label={introVideo.play} locale={locale} />
+            </Reveal>
+          </div>
+        </div>
+      </section>
 
       <StatsStrip items={content.stats} />
 

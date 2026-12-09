@@ -9,3 +9,8 @@ coverage
 .DS_Store
 *.tsbuildinfo
 tmp
+
+# Video de introducción: cuadros recortados y archivos intermedios
+tools/intro-video/clips/
+tools/intro-video/out/
+tools/intro-video/seg/
