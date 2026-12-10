@@ -10,7 +10,7 @@ import { CTASection } from "@/components/sections/cta-section";
 import { FAQSection } from "@/components/sections/faq-section";
 import { Hero } from "@/components/sections/hero";
 import { InteractiveSelector } from "@/components/sections/interactive-selector";
-import { INTRO_VIDEO_BASE, IntroVideo } from "@/components/sections/intro-video";
+import { IntroVideo } from "@/components/sections/intro-video";
 import { LatamMap } from "@/components/sections/latam-map";
 import { LoyaltyFlow } from "@/components/sections/loyalty-flow";
 import { ProductCard } from "@/components/sections/product-card";
@@ -18,6 +18,7 @@ import { StatsStrip } from "@/components/sections/stats-strip";
 import { SiteShell } from "@/components/site-shell";
 import { getLocalePrefix, getSeedCaseStudies, getSiteContent } from "@/lib/content";
 import { getAllBlogPosts } from "@/lib/blog";
+import { INTRO_VIDEO_BASE, INTRO_VIDEO_UPLOADED } from "@/lib/intro-video";
 import type { Locale } from "@/lib/types";
 
 export async function HomePage({ locale }: { locale: Locale }) {
@@ -194,7 +195,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
       description: introVideo.text,
       thumbnailUrl: `https://www.zegendia.com${INTRO_VIDEO_BASE}/intro-${locale}-h.jpg`,
       contentUrl: `https://www.zegendia.com${INTRO_VIDEO_BASE}/intro-${locale}-h.mp4`,
-      uploadDate: "2026-12-09",
+      uploadDate: INTRO_VIDEO_UPLOADED,
       duration: introVideo.duration,
       inLanguage: locale
     },

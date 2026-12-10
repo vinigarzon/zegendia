@@ -5,9 +5,7 @@ import { Play } from "lucide-react";
 import { useState } from "react";
 
 import { gaEvent } from "@/lib/analytics";
-
-/** Change the folder when the video changes, so browsers and the CDN fetch the new files. */
-export const INTRO_VIDEO_BASE = "/videos/zegendia/v1";
+import { INTRO_VIDEO_BASE } from "@/lib/intro-video";
 
 const PHONE = "(max-width: 767px)";
 
