@@ -1,17 +1,16 @@
 import { BlogIndexPage } from "@/components/pages/blog-index-page";
-import { getSiteContent } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 
 export default function Page() {
   return <BlogIndexPage locale="en" />;
 }
 
-export async function generateMetadata() {
-  const site = await getSiteContent("en");
+export function generateMetadata() {
   return buildMetadata({
-    description: site.meta.defaultDescription,
+    description:
+      "Ideas and guides from Zegendia for designing loyalty, incentive and reward delivery programs that work in Latin America.",
     locale: "en",
     path: "/en/blog",
-    title: "Blog | Zegendia"
+    title: "Loyalty and incentives blog | Zegendia"
   });
 }
